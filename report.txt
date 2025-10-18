@@ -1,0 +1,15 @@
+Garrett McNeill 
+
+Question 3 ) The data set represents a plant, and has 3 categories of each type of plant. We have 150 total samples, 50 of each type. The plants have 4 features all of which are continuous. All features are measured in cm which means that feature stretch will most likely not be a problem we encounter. The labels are categorical ( 3 specific categories). Categorical labels, similar measurements, continuous features, and low dimensionality makes this data set a good choice for kNN. 
+
+Question 4 ) When running my kNN algorithm on the data set, I split it in to 70% train 10% validate and 20% test. I also had to shuffle the data since it may have been imported in a sorted order, causing issues and bias within the model. Since I randomly shuffled the data points the results may vary slightly from iteration to iteration if the seed is randmoized. The results are as follows. 
+
+Best k found : 10
+Iris F1 Scores using (Weighted, Unweighted) : (0.9333333333333333, 0.9153439153439153)
+Iris Precision Scores (Weighted, Unweighted) : (0.9444444444444444, 0.9444444444444445)
+Iris Recall Scores (Weighted, Unweighted) : (0.9583333333333333, 0.9166666666666666)
+Iris Accuracy Scores (Weighted, Unweighted) : (0.9713804713804713, 0.9612794612794614)
+
+
+Question 5 )
+In my experiment my values did not change based on my distance function. When the data is not stretched, and outliers are not as harsh it makes sense that the distance functions don’t have any difference. The main difference in the distances is the euclidian punishes outliers more harshly than manhattan distance does. If our K is reasonably low and the data isn’t very noisy it is very plausible that the small changes in distances do not have great enough effect to alter the predictions of neighbors, therefore resulting in similar outputs. 
